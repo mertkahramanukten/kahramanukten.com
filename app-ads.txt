@@ -1,0 +1,3 @@
+# app-ads.txt for kahramanukten.com
+# Add your Google AdMob publisher line below once ads are enabled:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
